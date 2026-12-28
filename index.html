@@ -1,12 +1,26 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bestellung</title><link rel="stylesheet" href="style.css"></head>
 <!DOCTYPE html>
 <html lang="de">
-<footer>
-  <meta charset="UTF-8">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bestellung</title>
+  <link rel="stylesheet" href="style.css">
 
   <style>
-    /* Einfaches Styling für den Footer */
+    /* Sorgt dafür, dass der Body mindestens so hoch wie der Bildschirm ist */
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Der Hauptbereich nimmt den restlichen freien Platz ein */
+    main {
+      flex: 1;
+    }
+
+    /* Styling für den Footer */
     .site-footer {
       background-color: #f4f4f4;
       color: #333;
@@ -15,7 +29,7 @@
       border-top: 1px solid #ddd;
       font-family: Arial, sans-serif;
       font-size: 14px;
-      margin-top: 200px;
+      margin-top: auto; /* Drückt den Footer ganz nach unten */
     }
 
     .footer-links {
@@ -24,7 +38,7 @@
       margin: 10px 0 0 0;
       display: flex;
       justify-content: center;
-      gap: 20px; /* Abstand zwischen den Links */
+      gap: 20px;
     }
 
     .footer-links a {
@@ -36,14 +50,16 @@
       text-decoration: underline;
     }
   </style>
-</footer>
+</head>
 <body>
 
- 
+  <!-- Hier kommt dein Inhalt für die Bestellseite hin -->
+  <main>
+    
+  </main>
 
   <!-- Footer mit Impressum und Datenschutz -->
   <footer class="site-footer">
-
     <nav aria-label="Rechtliches">
       <ul class="footer-links">
         <li><a href="impressum.html">Impressum</a></li>
