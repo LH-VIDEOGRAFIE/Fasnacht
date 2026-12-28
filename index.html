@@ -10,7 +10,7 @@
     /* Sorgt dafür, dass der Body mindestens so hoch wie der Bildschirm ist */
     body {
       margin: 0;
-      min-height: flex;
+      min-height: 100vh; /* <-- Hier stand vorher "flex", das war der Fehler */
       display: flex;
       flex-direction: column;
     }
@@ -70,7 +70,7 @@
 
 </body>
 </html>
-  
+
   <body><div id="hd"></div><main id="app"></main>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
