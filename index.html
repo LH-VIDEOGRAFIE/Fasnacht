@@ -1,75 +1,51 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bestellung</title>
-  <link rel="stylesheet" href="style.css">
-
-  <style>
-    /* Platz nach unten lassen, damit der Footer später nichts verdeckt */
-    body {
-      margin: 0;
-      padding-bottom: 80px;
-    }
-
-    /* Footer fest ganz unten am Bildschirmrand */
-    .site-footer {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      background-color: #f4f4f4;
-      color: #333;
-      text-align: center;
-      padding: 20px 10px;
-      border-top: 1px solid #ddd;
-      font-family: Arial, sans-serif;
-      font-size: 14px;
-      box-sizing: border-box;
-      z-index: 100;
-    }
-
-    .footer-links {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-    }
-
-    .footer-links a {
-      color: #333;
-      text-decoration: none;
-    }
-
-    .footer-links a:hover {
-      text-decoration: underline;
-    }
-  </style>
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bestellung</title><link rel="stylesheet" href="style.css">
+<style>
+  body {
+    padding-bottom: 70px; /* Verhindert, dass der Footer den "Bestellen"-Button verdeckt */
+  }
+  .site-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+    padding: 15px 10px;
+    border-top: 1px solid #ddd;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+    z-index: 100;
+  }
+  .footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  .footer-links a {
+    color: #333;
+    text-decoration: none;
+  }
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+</style>
 </head>
-<body>
+<body><div id="hd"></div><main id="app"></main>
 
-  <!-- Hier kommt dein Inhalt für die Bestellseite hin -->
-  <main>
-    
-  </main>
+<footer class="site-footer">
+  <nav aria-label="Rechtliches">
+    <ul class="footer-links">
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul>
+  </nav>
+</footer>
 
-  <!-- Footer mit Impressum und Datenschutz -->
-  <footer class="site-footer">
-    <nav aria-label="Rechtliches">
-      <ul class="footer-links">
-        <li><a href="impressum.html">Impressum</a></li>
-        <li><a href="datenschutz.html">Datenschutz</a></li>
-      </ul>
-    </nav>
-  </footer>
-
-</body>
-</html>
-
-  <body><div id="hd"></div><main id="app"></main>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
