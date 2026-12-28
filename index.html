@@ -1,5 +1,65 @@
 <!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bestellung</title><link rel="stylesheet" href="style.css"></head>
-<body><div id="hd"></div><main id="app"></main>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Website</title>
+  <style>
+    /* Einfaches Styling für den Footer */
+    .site-footer {
+      background-color: #f4f4f4;
+      color: #333;
+      text-align: center;
+      padding: 20px 10px;
+      border-top: 1px solid #ddd;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px; /* Abstand zwischen den Links */
+    }
+
+    .footer-links a {
+      color: #333;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hier steht dein normaler Website-Inhalt -->
+  <main style="padding: 20px;">
+    <h1>Willkommen auf meiner Website</h1>
+    <p>Inhalt der Seite...</p>
+  </main>
+
+  <!-- Footer mit Impressum und Datenschutz -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Dein Name / Deine Firma</p>
+    <nav aria-label="Rechtliches">
+      <ul class="footer-links">
+        <li><a href="impressum.html">Impressum</a></li>
+        <li><a href="datenschutz.html">Datenschutz</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+</body>
+</html>
+  
+  <body><div id="hd"></div><main id="app"></main>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
